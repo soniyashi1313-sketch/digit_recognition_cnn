@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter / OS / IDE junk
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# NOTE: model/digit_cnn.keras ko jaan-boojh kar ignore NAHI kiya gaya
+# (file chhoti hai, GitHub par upload kar sakte ho).
+
+# App generated / local files
+assets/prediction_history.json
+tf_error.txt
